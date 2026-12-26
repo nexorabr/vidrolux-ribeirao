@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Vidrolux | Vidraçaria em Ribeirão Preto</title><meta name="robots" content="noindex">
+<meta name="description" content="Box, espelhos, portas e fechamentos em vidro em Ribeirão Preto. Peça seu orçamento pelo WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@500;700;800;900&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css">
+<style>
+:root{--tinta:#14090e;--vinho:#5e1229;--vinho2:#8a1c3f;--areia:#ecd6a6;--papel:#f5f0ea;--txt:#241418;--mut:#5d4a50;--f1:"Epilogue",system-ui,sans-serif;--f2:"Work Sans",system-ui,sans-serif;--pad:20px}
+*{box-sizing:border-box;margin:0}
+html,body{overflow-x:clip}
+html{scroll-behavior:smooth}
+body{font:400 17px/1.6 var(--f2);color:var(--txt);background:var(--papel);padding-bottom:0}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3{font-family:var(--f1);line-height:1.02;letter-spacing:-.02em}
+a{color:inherit}
+.w{max-width:1160px;margin:0 auto;padding:0 var(--pad)}
+section{padding:72px 0}
+.rot{font:700 12px/1 var(--f1);letter-spacing:.18em;text-transform:uppercase;color:var(--vinho2);margin-bottom:16px;display:block}
+.esc .rot,.vin .rot{color:var(--areia)}
+h2{font-size:clamp(34px,8vw,64px);font-weight:900;margin-bottom:20px;text-wrap:balance}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:0 28px;background:var(--areia);color:var(--tinta);font:800 16px/1 var(--f1);text-decoration:none;border-radius:4px;letter-spacing:.01em}
+.btn.v{background:var(--vinho);color:#fff}
+/* topo */
+.topo{background:var(--tinta);color:#fff;padding:0}
+.bar{display:flex;justify-content:space-between;align-items:center;padding:16px var(--pad);max-width:1160px;margin:0 auto}
+.logo{font:900 22px/1 var(--f1);letter-spacing:-.02em}.logo b{color:var(--areia)}
+.bar a.mini{font:700 14px/1 var(--f1);text-decoration:none;border:1.5px solid var(--areia);color:var(--areia);padding:11px 16px;border-radius:4px}
+.hero{display:grid;grid-template-columns:minmax(0,1fr);}
+.hero .pic{order:1;aspect-ratio:4/3;overflow:hidden}
+.hero .pic img{width:100%;height:100%;object-fit:cover;object-position:50% 60%}
+.hero .tx{order:2;padding:36px var(--pad) 56px}
+.hero h1{font-size:clamp(44px,12.5vw,104px);font-weight:900;margin-bottom:20px}
+.hero h1 em{font-style:normal;color:var(--areia)}
+.hero p.l{font-size:19px;color:#e6d9dc;max-width:34ch;margin-bottom:28px}
+.nota{display:flex;gap:14px;align-items:center;margin-top:26px;font:600 15px/1.3 var(--f2);color:#e6d9dc}
+.nota strong{font:900 38px/1 var(--f1);color:var(--areia)}
+@media(min-width:900px){.hero{grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);min-height:640px}.hero .tx{order:1;align-self:center;padding:40px 48px 40px max(var(--pad),calc((100vw - 1160px)/2 + 20px))}.hero .pic{order:2;aspect-ratio:auto;height:100%}}
+/* faixa */
+.fx{background:var(--areia);color:var(--tinta);padding:22px 0}
+.fx .w{display:flex;flex-wrap:wrap;gap:8px 28px;font:700 15px/1.4 var(--f1)}
+.fx span::before{content:"";display:inline-block;width:8px;height:8px;background:var(--vinho);margin-right:10px;transform:rotate(45deg)}
+/* servicos */
+.sv{display:grid;grid-template-columns:minmax(0,1fr);gap:0;margin-bottom:36px;background:#fff;border-bottom:4px solid var(--vinho)}
+.sv .pic{aspect-ratio:5/4;overflow:hidden}.sv .pic img{width:100%;height:100%;object-fit:cover}
+.sv .tx{padding:26px 22px 30px}
+.sv .n{font:900 14px/1 var(--f1);color:var(--vinho2);letter-spacing:.14em}
+.sv h3{font-size:32px;font-weight:800;margin:10px 0 12px}
+.sv p{color:var(--mut);margin-bottom:20px}
+.lk{font:800 15px/1 var(--f1);color:var(--vinho);text-decoration:none;border-bottom:2px solid var(--vinho);padding-bottom:6px;display:inline-block;min-height:24px}
+@media(min-width:900px){.sv{grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);align-items:stretch}.sv:nth-child(even) .pic{order:2}.sv .tx{align-self:center;padding:40px}.sv .pic{aspect-ratio:auto;min-height:380px}}
+/* galeria */
+.esc{background:var(--tinta);color:#fff}
+.gal{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.g .pic{aspect-ratio:1/1.1;overflow:hidden}.g .pic img{width:100%;height:100%;object-fit:cover}
+.g3,.g4{grid-column:1/-1}.g3 .pic{aspect-ratio:16/10}.g4 .pic{aspect-ratio:21/9}
+.gal+p{margin-top:22px;color:#cdbcc1;font-size:15px}
+
+/* passos */
+.ps{display:grid;gap:0;counter-reset:p}
+.ps li{list-style:none;border-top:2px solid var(--tinta);padding:26px 0 30px;display:grid;grid-template-columns:64px minmax(0,1fr);gap:8px 16px}
+.ps li::before{counter-increment:p;content:"0" counter(p);font:900 44px/1 var(--f1);color:var(--vinho2);grid-row:span 2}
+.ps h3{font-size:26px;font-weight:800}.ps p{color:var(--mut)}
+@media(min-width:900px){.ps{grid-template-columns:repeat(3,minmax(0,1fr));gap:32px}.ps li{grid-template-columns:1fr;border-top:2px solid var(--tinta)}.ps li::before{grid-row:auto}}
+/* vinho: avaliacoes */
+.vin{background:var(--vinho);color:#fff}
+.vin h2{color:#fff}
+.rv{display:grid;gap:16px}
+blockquote{background:rgba(0,0,0,.22);padding:26px 24px;border-left:4px solid var(--areia)}
+.st{color:var(--areia);letter-spacing:.14em;font-size:20px;margin-bottom:10px}
+blockquote p{font:500 19px/1.5 var(--f2);margin-bottom:14px}
+cite{font:700 14px/1 var(--f1);font-style:normal;color:var(--areia)}
+@media(min-width:900px){.rv{grid-template-columns:repeat(2,minmax(0,1fr))}}
+/* pedido */
+[data-pedido]{background:#fff;padding:28px 22px;border-top:4px solid var(--vinho)}
+[data-pedido] legend{font:800 22px/1.2 var(--f1);margin-bottom:14px}
+fieldset{border:0;padding:0;display:grid;gap:10px;margin-bottom:22px}
+[data-pedido] label:has(input[type=checkbox]){display:flex;align-items:center;padding:12px 16px;border:2px solid #d8cdd0;background:var(--papel);font-weight:600}
+[data-pedido] label:has(input[type=checkbox]:checked){background:var(--vinho);border-color:var(--vinho);color:#fff}
+[data-pedido] label:has(:focus-visible){outline:3px solid var(--vinho2);outline-offset:2px}
+[data-pedido] label[for]{display:block;font-weight:600;margin-bottom:8px}
+[data-pedido] input[type=text]{border:2px solid #d8cdd0;padding:0 14px;font-family:var(--f2);background:#fff;color:var(--txt);border-radius:0}
+[data-msg]{margin:18px 0;padding:16px;background:var(--papel);border-left:4px solid var(--vinho);font-size:16px;color:var(--mut)}
+[data-pedido] .btn{width:100%}
+.ped{display:grid;gap:28px}.ped .tx p{color:var(--mut);max-width:42ch}
+@media(min-width:900px){.ped{grid-template-columns:minmax(0,.8fr) minmax(0,1fr);align-items:start;gap:60px}}
+/* duvidas */
+.dv{background:#ebe3dc}
+details{border-top:2px solid var(--tinta);padding:6px 0}details:last-of-type{border-bottom:2px solid var(--tinta)}
+summary{font:800 20px/1.25 var(--f1)}
+details p{padding:4px 0 18px;color:var(--mut);max-width:60ch}
+/* horario */
+.hr{display:grid;gap:36px}
+.hr dl{display:grid;grid-template-columns:auto 1fr;gap:12px 24px;font-size:18px}
+.hr dt{font-weight:600;color:var(--areia)}.hr dd{margin:0}
+.hr address{font-style:normal;font-size:20px;line-height:1.5;margin-bottom:22px}
+@media(min-width:900px){.hr{grid-template-columns:repeat(2,minmax(0,1fr));gap:60px}}
+footer{background:var(--tinta);color:#9c8a90;padding:28px var(--pad) 120px;font-size:14px;text-align:center}
+.fix{position:fixed;left:16px;right:16px;bottom:16px;z-index:20;transform:translateY(170%);transition:transform 320ms cubic-bezier(.23,1,.32,1)}
+.fix.on{transform:none}.fix .btn{width:100%;box-shadow:0 8px 24px rgba(0,0,0,.35)}
+@media(min-width:900px){.fix{left:auto;right:24px;width:300px}}
+</style></head><body>
+<header class="topo">
+<div class="bar"><div class="logo">Vidro<b>lux</b></div><a data-btn data-botao-topo class="mini" href="https://wa.me/5516992280665?text=Oi%2C%20Vidrolux%21%20Vim%20pelo%20site%20e%20quero%20pedir%20um%20or%C3%A7amento." target="_blank" rel="noopener">Orçamento</a></div>
+<div class="hero"><div class="tx"><h1 data-abre="0">Vidro <em>na medida</em> do seu espaço.</h1>
+<p class="l" data-abre="1">Box, espelhos, portas e fechamentos em vidro em Ribeirão Preto.</p>
+<div data-cta-topo data-abre="2"><a data-btn class="btn" href="https://wa.me/5516992280665?text=Oi%2C%20Vidrolux%21%20Vim%20pelo%20site%20e%20quero%20pedir%20um%20or%C3%A7amento." target="_blank" rel="noopener">Pedir orçamento no WhatsApp</a></div>
+<div class="nota" data-abre="3"><strong>4,7</strong><span>nota no Google<br>58 avaliações de clientes</span></div></div>
+<div class="pic" data-abre="1"><img src="img/hero.jpg" alt="Fechamento em vidro feito pela Vidrolux" width="1200" height="553" fetchpriority="high"></div></div>
+</header>
+<div class="fx"><div class="w"><span>Campos Elísios, Ribeirão Preto</span><span>Segunda a sexta, 7h30 às 17h30</span><span>Orçamento pelo WhatsApp</span></div></div>
+
+<section id="servicos"><div class="w"><span class="rot">O que fazemos</span><h2>Cinco serviços, todos em vidro.</h2>
+<p style="color:var(--mut);max-width:46ch;margin-bottom:40px">Cada foto abaixo é de um trabalho feito pela Vidrolux. Escolha o que você precisa e peça o orçamento.</p>
+<article class="sv" data-entra="foto"><div class="pic"><img src="img/s1.jpg" alt="Box de banheiro feito pela Vidrolux" loading="lazy" width="1000" height="800"></div>
+<div class="tx"><span class="n">01</span><h3>Box de banheiro</h3><p>Vidro temperado para o banho, com perfil e acabamento que combinam com o azulejo.</p><a data-btn class="lk" href="https://wa.me/5516992280665?text=Oi%2C%20Vidrolux%21%20Vim%20pelo%20site.%20Quero%20um%20or%C3%A7amento%20de%20box%20de%20banheiro." target="_blank" rel="noopener">Pedir orçamento</a></div></article>
+<article class="sv" data-entra="foto"><div class="pic"><img src="img/s2.jpg" alt="Espelhos feito pela Vidrolux" loading="lazy" width="1000" height="800"></div>
+<div class="tx"><span class="n">02</span><h3>Espelhos</h3><p>Espelho grande no banheiro e no lavabo, com o vidro cortado na medida da parede.</p><a data-btn class="lk" href="https://wa.me/5516992280665?text=Oi%2C%20Vidrolux%21%20Vim%20pelo%20site.%20Quero%20um%20or%C3%A7amento%20de%20espelho." target="_blank" rel="noopener">Pedir orçamento</a></div></article>
+<article class="sv" data-entra="foto"><div class="pic"><img src="img/s3.jpg" alt="Fechamento em vidro feito pela Vidrolux" loading="lazy" width="1000" height="800"></div>
+<div class="tx"><span class="n">03</span><h3>Fechamento em vidro</h3><p>Fechamento de varanda e área de lazer com vidro, para aproveitar o espaço sem perder a vista.</p><a data-btn class="lk" href="https://wa.me/5516992280665?text=Oi%2C%20Vidrolux%21%20Vim%20pelo%20site.%20Quero%20um%20or%C3%A7amento%20de%20fechamento%20em%20vidro." target="_blank" rel="noopener">Pedir orçamento</a></div></article>
+<article class="sv" data-entra="foto"><div class="pic"><img src="img/s4.jpg" alt="Portas de vidro feito pela Vidrolux" loading="lazy" width="1000" height="800"></div>
+<div class="tx"><span class="n">04</span><h3>Portas de vidro</h3><p>Porta de vidro para entrada, loja e ambiente interno, com ferragem preta firme.</p><a data-btn class="lk" href="https://wa.me/5516992280665?text=Oi%2C%20Vidrolux%21%20Vim%20pelo%20site.%20Quero%20um%20or%C3%A7amento%20de%20porta%20de%20vidro." target="_blank" rel="noopener">Pedir orçamento</a></div></article>
+<article class="sv" data-entra="foto"><div class="pic"><img src="img/s5.jpg" alt="Portas de correr e divisórias feito pela Vidrolux" loading="lazy" width="1000" height="800"></div>
+<div class="tx"><span class="n">05</span><h3>Portas de correr e divisórias</h3><p>Painéis de vidro que correm e dividem os ambientes sem fechar a luz.</p><a data-btn class="lk" href="https://wa.me/5516992280665?text=Oi%2C%20Vidrolux%21%20Vim%20pelo%20site.%20Quero%20um%20or%C3%A7amento%20de%20porta%20de%20correr%20ou%20divis%C3%B3ria%20de%20vidro." target="_blank" rel="noopener">Pedir orçamento</a></div></article>
+</div></section>
+
+<section class="esc" id="trabalhos"><div class="w"><span class="rot">Trabalhos feitos</span><h2>Vidro instalado, de perto.</h2>
+<div class="gal"><figure class="g g1" data-entra="foto"><div class="pic"><img src="img/g1.jpg" alt="Trabalho da Vidrolux 1" loading="lazy"></div></figure><figure class="g g2" data-entra="foto"><div class="pic"><img src="img/g2.jpg" alt="Trabalho da Vidrolux 2" loading="lazy"></div></figure><figure class="g g3" data-entra="foto"><div class="pic"><img src="img/g3.jpg" alt="Trabalho da Vidrolux 3" loading="lazy"></div></figure><figure class="g g4" data-entra="foto"><div class="pic"><img src="img/g4.jpg" alt="Trabalho da Vidrolux 4" loading="lazy"></div></figure><figure class="g g5" data-entra="foto"><div class="pic"><img src="img/g5.jpg" alt="Trabalho da Vidrolux 5" loading="lazy"></div></figure><figure class="g g6" data-entra="foto"><div class="pic"><img src="img/g6.jpg" alt="Trabalho da Vidrolux 6" loading="lazy"></div></figure></div><p>Fotos de serviços feitos pela Vidrolux.</p></div></section>
+
+<section id="como"><div class="w"><span class="rot">Como funciona</span><h2>Três passos, sem complicação.</h2>
+<ol class="ps" style="padding:0">
+<li data-entra="sobe"><h3>Mande a mensagem</h3><p>Conte pelo WhatsApp o que precisa e, se puder, mande uma foto do lugar.</p></li>
+<li data-entra="sobe"><h3>Receba o orçamento</h3><p>Com as informações em mãos, a Vidrolux passa o orçamento para você.</p></li>
+<li data-entra="sobe"><h3>Serviço feito</h3><p>Combinado o orçamento, o vidro é instalado no seu espaço.</p></li></ol></div></section>
+
+<section class="vin" id="avaliacoes"><div class="w"><span class="rot">Avaliações no Google</span><h2>Quem deu 5 estrelas.</h2>
+<div class="rv"><blockquote data-entra="sobe"><div class="st" aria-label="5 estrelas">★★★★★</div><p>Amei o serviço, ficou perfeito,super recomendo</p><cite>Eliane C., no Google</cite></blockquote><blockquote data-entra="sobe"><div class="st" aria-label="5 estrelas">★★★★★</div><p>Excelentes profissionais, entrega dentro do prazo, serviço de confiança.</p><cite>Samira P., no Google</cite></blockquote><blockquote data-entra="sobe"><div class="st" aria-label="5 estrelas">★★★★★</div><p>Ótimo atendimento, preço bom e rapidez, produto excelente.</p><cite>Maria Rita M., no Google</cite></blockquote><blockquote data-entra="sobe"><div class="st" aria-label="5 estrelas">★★★★★</div><p>Sou cliente há anos e dou nota 1000 tanto para o atendimento..como para os serviços prestados que são de excelente qualidade com valores justos e muita facilidade para negociar..Super indico..</p><cite>Penelope R., no Google</cite></blockquote></div></div></section>
+
+<section id="pedido"><div class="w ped"><div class="tx"><span class="rot">Monte o seu orçamento</span><h2>Marque o que precisa e envie.</h2><p>A mensagem sai pronta no seu WhatsApp. É só conferir e enviar.</p></div>
+<form data-pedido="5516992280665" data-oi="Oi, Vidrolux! Vim pelo site e quero" data-verbo="pedir" data-vazio="pedir um orçamento" data-fim="Pode me passar um orçamento?">
+<fieldset><legend>O que você precisa?</legend><label><input type="checkbox" value="box de banheiro">box de banheiro</label><label><input type="checkbox" value="espelho">espelho</label><label><input type="checkbox" value="fechamento em vidro">fechamento em vidro</label><label><input type="checkbox" value="porta de vidro">porta de vidro</label><label><input type="checkbox" value="porta de correr ou divisória">porta de correr ou divisória</label></fieldset>
+<label for="det">Bairro e o que precisa</label><input id="det" type="text" maxlength="160" placeholder="Ex.: Campos Elísios, box para banheiro">
+<p data-msg aria-live="polite">Oi, Vidrolux! Vim pelo site e quero pedir um orçamento.</p>
+<a data-btn data-envia class="btn v" href="https://wa.me/5516992280665" target="_blank" rel="noopener">Enviar no WhatsApp</a></form></div></section>
+
+<section class="dv" id="duvidas"><div class="w"><span class="rot">Dúvidas</span><h2>O que mais perguntam.</h2>
+<details><summary>Como peço um orçamento?</summary><p>Pelo WhatsApp: clique em qualquer botão desta página, conte o que precisa e, se puder, mande uma foto do lugar.</p></details>
+<details><summary>Onde fica a Vidrolux?</summary><p>Na Rua Sergipe, 392, Campos Elísios, Ribeirão Preto, SP.</p></details>
+<details><summary>Qual o horário de atendimento?</summary><p>De segunda a sexta, das 7h30 às 12h e das 13h30 às 17h30. Sábado e domingo fechado.</p></details>
+<details><summary>Quais serviços vocês fazem?</summary><p>Box de banheiro, espelhos, fechamento em vidro, portas de vidro e portas de correr ou divisórias.</p></details>
+<details><summary>Quanto custa?</summary><p>O valor depende da medida e do tipo de vidro. Pergunte no WhatsApp.</p></details></div></section>
+
+<section class="esc" id="onde"><div class="w hr"><div><span class="rot">Onde estamos</span><h2>Venha ou chame.</h2>
+<address>Rua Sergipe, 392<br>Campos Elísios, Ribeirão Preto, SP<br>CEP 14080-040</address>
+<a data-btn class="btn" href="https://wa.me/5516992280665?text=Oi%2C%20Vidrolux%21%20Vim%20pelo%20site%20e%20quero%20pedir%20um%20or%C3%A7amento." target="_blank" rel="noopener">Chamar no WhatsApp</a></div>
+<div><span class="rot">Horário</span><dl><dt>Segunda a sexta</dt><dd>7h30 às 12h<br>13h30 às 17h30</dd><dt>Sábado</dt><dd>Fechado</dd><dt>Domingo</dt><dd>Fechado</dd></dl></div></div></section>
+<footer>Vidrolux, vidraçaria em Ribeirão Preto</footer>
+<div class="fix" id="fix"><a data-btn class="btn" href="https://wa.me/5516992280665?text=Oi%2C%20Vidrolux%21%20Vim%20pelo%20site%20e%20quero%20pedir%20um%20or%C3%A7amento." target="_blank" rel="noopener">Pedir orçamento no WhatsApp</a></div>
+<script>(function(){var f=document.getElementById('fix');function t(){f.classList.toggle('on',scrollY>700)}addEventListener('scroll',t,{passive:true});t()})()</script>
+<script src="kit.js" defer></script>
+</body></html>
